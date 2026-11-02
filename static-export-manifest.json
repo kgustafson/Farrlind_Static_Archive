@@ -1,9 +1,9 @@
 {
   "source": "farrlind_archive_app",
   "output_dir": "dist/archive",
-  "page_count": 101,
-  "file_count": 147,
-  "byte_count": 183863521,
+  "page_count": 103,
+  "file_count": 149,
+  "byte_count": 183908693,
   "song_audio_files": 28,
   "world_map_files": 1,
   "pages": [
@@ -80,6 +80,8 @@
     "/sessions/session30/summary",
     "/sessions/session31/diary",
     "/sessions/session31/summary",
+    "/sessions/session32/diary",
+    "/sessions/session32/summary",
     "/songbook/1/lyrics",
     "/songbook/2/lyrics",
     "/songbook/3/lyrics",
